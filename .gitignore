@@ -1,0 +1,12 @@
+.next
+node_modules
+out
+dist
+.env
+.env.local
+*.log
+.tools
+.pnpm-store
+lifeos-dev.log
+lifeos-dev.err.log
+_tmp_*
